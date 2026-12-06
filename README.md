@@ -5,7 +5,8 @@ This repository contains a selected public version of the frontend, showcasing t
 The frontend was developed using React and TypeScript, with a Spring Boot backend providing server-side functionality. <br>
 Additional development materials, testing resources, design assets and documentation can be presented and discussed during the interview process. <br>
 <br>
-🎥 **Website Walkthrough:** [Watch the Coffee District demo on Vimeo]( https://vimeo.com/1247966695/970fde48ab?fl=ip&fe=ec)
+🎥 **Website Walkthrough:** [Watch the Coffee District demo on Vimeo](https://vimeo.com/1253072873/cb6985234d)
+
 <br> <br>
 🔗 **Backend Repository:** [Coffee District Backend](https://github.com/fazilak-a/coffee-district-backend) <br>
 
@@ -14,6 +15,7 @@ Additional development materials, testing resources, design assets and documenta
 ## Technologies
 - React, TypeScript and Vite
 - CSS3
+- HTML5
 - React Router
 - React Hook Form
 - React Context API 
