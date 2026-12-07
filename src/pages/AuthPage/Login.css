@@ -1,0 +1,140 @@
+
+    .login-page {
+        min-height: calc(100vh - var(--navbar-height));
+        position: relative;
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-start;
+        padding: 50px 90px;
+        box-sizing: border-box;
+
+        background-image: url("../../assets/images/Backgrounds/sample-login-image.jpg");
+        background-size: auto;
+        background-position: left center;
+        background-repeat: no-repeat;
+        z-index: 1;
+    }
+
+
+    .back-container-login {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+        z-index: 2;
+
+        width: 625px;
+        height: auto;
+        position: relative;
+        margin: 0;
+        padding-bottom: 200px;
+        border-radius: 10px;
+        box-sizing: border-box;
+    }
+
+
+    .back-container-login h1 {
+        font-size: 40px;
+        margin-top: 100px;
+        color: #EAECF0;
+        font-weight: lighter;
+    }
+
+
+    .back-container-login h2 {
+        font-size: 30px;
+        text-align: center;
+        color: #524646;
+    }
+
+
+    .back-container-login p {
+        font-size: 18px;
+        text-align: center;
+        margin-top: 20px;
+        color: #EAECF0;
+    }
+
+
+
+    .auth-form-login {
+        position: relative;
+        z-index: 2;
+        width: 450px;
+        height: auto;
+        margin: 60px auto 0;
+    }
+
+
+    .auth-form-login input {
+        box-sizing: border-box;
+        background-color: #E8EDF2;
+        height: 45px;
+        width: 100%;
+        border-radius: 5px;
+        padding: 10px;
+        border: none;
+        outline: none;
+    }
+
+
+    .auth-form-login h3 {
+        color: #E8EDF2;
+        font-size: 18px;
+        margin-bottom: 16px;
+        margin-top: 18px;
+        font-weight: lighter;
+    }
+
+
+    .auth-form-login button {
+        box-sizing: border-box;
+        height: 50px;
+        width: 100%;
+        border-radius: 8px;
+        border: none;
+        background-color: #1A1919;
+        color: #c8c8c8;
+        margin-top: 25px;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+
+    .auth-form-login button:hover {
+        background-color: #ef6c2f;
+        color: #1f1d1c;
+        transition: .3s;
+    }
+
+
+    .auth-error {
+        color: red !important;
+        font-size: 15px;
+        margin-top: 8px;
+        text-align: center;
+    }
+
+
+    .account-bottom {
+        display: flex;
+        justify-content: center;
+        color: #E8EDF2;
+        margin-bottom: 15px;
+    }
+
+
+    .account-bottom p {
+        margin-top: 35px;
+    }
+
+
+    .account-bottom a {
+        color: black;
+    }
+
+
+    .account-bottom .register-link:hover {
+        text-decoration: underline;
+    }
