@@ -1,0 +1,107 @@
+
+        .cart-row-container {
+            display: flex;
+            align-items: center;
+            padding: 25px 20px;
+            border-bottom: 1px solid #D5D5D5;
+            width: 100%;
+        }
+
+
+        /* ---------------------- Cart Info ------------------ */
+
+        /* Product image and title belong to the same flex column. */
+        .cart-product {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 0 0 45%;
+            min-width: 0;
+        }
+
+
+        .cart-product img {
+            width: 100px;
+            height: 110px;
+            object-fit: cover;
+            border-radius: 3px;
+        }
+
+
+        .cart-product h2 {
+            font-size: 18px;
+            margin-bottom: 0.5rem;
+            color: #8a8a8a;
+        }
+
+
+        .cart-unit-price {
+            flex: 0 0 15%;
+            text-align: center;
+            font-size: 16px;
+            color: #8a8a8a;
+        }
+
+
+        .cart-item-subtotal {
+            flex: 0 0 15%;
+            text-align: center;
+            font-size: 18px;
+            color: #8a8a8a;
+        }
+
+
+        /* ---------------------- Quantity ------------------ */
+
+        .qty-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex: 0 0 15%;
+        }
+
+
+        .qty-btn button {
+            background: none;
+            width: 25px;
+            height: 25px;
+            cursor: pointer;
+            color: darkslategrey;
+            outline: none;
+            border: none;
+            font-size: 18px;
+        }
+
+
+        .qty-btn button:hover {
+            color: #ff6b35;
+        }
+
+
+        .qty-btn span {
+            font-size: 18px;
+            color: #8a8a8a;
+        }
+
+
+        /* ---------------------- Remove ------------------ */
+
+        .item-remove {
+            display: flex;
+            justify-content: center;
+            flex: 0 0 10%;
+            color: #8a8a8a;
+            text-decoration: underline;
+            font-size: 12px;
+            cursor: pointer;
+
+            background: none;
+            border: none;
+            padding: 0;
+        }
+
+
+        .item-remove:hover {
+            color: #ff6b35;
+        }
