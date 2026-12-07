@@ -1,0 +1,107 @@
+
+
+    .footer {
+        max-width: 1900px;
+        width: 100%;
+        margin: 0 auto;
+        background: #e8e4dc;
+        padding: clamp(2rem, 4vw, 3.12rem) clamp(1.25rem, 5vw, 4.37rem);
+    }
+
+
+    .footer-top {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1.5rem;
+        color: #666666;
+        line-height: 1.8;
+    }
+
+
+    .footer-top h4 {
+        font-size: clamp(1.05rem, 0.95rem + 0.35vw, 1.25rem);
+        margin-bottom: 0.5rem;
+        color: #555;
+    }
+
+
+    .footer-top p,
+    .rights {
+        margin: 0;
+        font-size: clamp(0.875rem, 0.825rem + 0.2vw, 1rem);
+        text-align: left;
+        transition: 0.3s;
+    }
+
+
+    .footer-top p:hover {
+        color: #ef6c2f;
+        cursor: pointer;
+    }
+
+
+    .footer hr {
+        border: none;
+        border-top: 1px solid #c6c6c6;
+        margin: clamp(1.5rem, 3vw, 2.5rem) 0;
+    }
+
+
+    .footer-bottom {
+        width: 100%;
+    }
+
+
+    .footer-bottom .logo {
+        margin: 0;
+        font-size: clamp(1.5rem, 8.2vw, 9.45rem);
+        letter-spacing: clamp(0.1rem, 0.7vw, 1.1rem);
+        line-height: 1;
+        font-weight: 800;
+        white-space: nowrap;
+        color: #c5c1c1;
+        text-align: center;
+    }
+
+
+
+
+    /* ------------ ----------   Medium Screens (601px - 920px)  ------------ -----------    */
+
+
+
+    @media screen and (max-width: 920px) {
+        .footer-top {
+            justify-content: center;
+            gap: 3rem 4rem;
+        }
+
+
+    }
+
+
+
+    /* ------------ ----------   Small Screens (600px and below) ------------ -----------    */
+
+
+    @media screen and (max-width: 600px) {
+        .footer-column {
+            flex: 1 1 40%;
+            min-width: 0;
+        }
+
+
+        .rights {
+            flex: 1 1 100%;
+        }
+
+
+        .footer-bottom .logo {
+            font-size: clamp(1.7rem, 8.5vw, 3rem);
+            letter-spacing: 0.1rem;
+
+        }
+
+    }

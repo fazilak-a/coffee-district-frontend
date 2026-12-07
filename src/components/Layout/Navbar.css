@@ -1,0 +1,140 @@
+
+
+    .navbar {
+        max-width: 1900px;
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 150px;
+        background-color: #100C08;
+        z-index: 1000;
+    }
+
+
+
+    .logo-home {
+        max-width: 16.25rem;
+        max-height: 4.8rem;
+    }
+
+
+
+    .logo-home img {
+        width: 100%;
+        max-height: 4.5rem;
+        object-fit: contain;
+    }
+
+
+    .navbar-links {
+        display: flex;
+        gap: 2.18rem;
+        font-size: 1.2em;
+        line-height: 0.95;
+        letter-spacing: 0.02em;
+    }
+
+
+    .navbar-links a {
+        max-width: 90%;
+        position: relative;
+        text-decoration: none;
+        color: #e8650a;
+        transition: color 0.25s ease;
+
+    }
+
+
+
+    .navbar-links a:hover {
+        color: #D0E7E6;
+    }
+
+
+
+    .navbar-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -0.37rem;
+        left: 0;
+        width: 0;
+        height: 0.12rem;
+        background-color: #D0E7E6;
+        transition: width 0.25s ease;
+    }
+
+
+
+    .navbar-links a:hover::after {
+        max-width: 100%;
+    }
+
+
+
+    .navbar-links a.active {
+        color: #D0E7E6 ;
+    }
+
+
+
+    .navbar-links a.active::after {
+        max-width: 100%;
+        background:
+                linear-gradient(to left,
+                rgba(70, 0, 300, 1),
+                rgba(149, 0, 138, 1),
+                rgba(235, 0, 0, 1));
+    }
+
+
+
+
+
+
+    /* ------------   min-width 601px  /  medium/large devices    ----------- */
+
+
+    @media screen and (min-width: 601px) and (max-width: 920px) {
+
+        /* missing hamburguer */
+
+        .navbar {
+            display: flex;
+            /* change to space-between later w/ hamburguer */
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .navbar-links {
+            display: none
+        }
+
+    }
+
+    /* ------------    max-width 600px /  small devices   ----------- */
+
+
+    @media screen and (max-width: 600px) {
+
+        /* missing hamburger */
+
+        .navbar {
+            display: flex;
+            /* change to space-between later w/ hamburguer*/
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .navbar-links {
+            display:none
+        }
+
+
+    }
+

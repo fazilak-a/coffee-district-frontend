@@ -1,0 +1,70 @@
+
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+
+
+    html,
+    body,
+    #root {
+        min-height: 100%;
+        width: 100%;
+        color: black;
+    }
+
+
+    :root {
+        --navbar-height: 80px;
+    }
+
+
+    html{
+        scrollbar-width: thin;
+        scrollbar-color: #8B7355 #100C08;
+    }
+
+
+    body {
+        font-family: "Inter", sans-serif;
+        color: #ffffff;
+        background-color: #100C08;
+    }
+
+
+    button,
+    input,
+    textarea,
+    select {
+        font: inherit;
+    }
+
+
+    button {
+        cursor: pointer;
+    }
+
+
+    a {
+        text-decoration: none;
+    }
+
+
+    img {
+        max-width: 100%;
+        display: block;
+    }
+
+
+
+    /*
+    ACCESSIBILITY
+    */
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
