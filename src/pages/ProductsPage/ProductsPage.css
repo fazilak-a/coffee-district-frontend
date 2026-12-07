@@ -1,0 +1,21 @@
+
+
+
+
+    .products-page {
+        min-height: calc(100vh - var(--navbar-height));
+        background-color: #FAFAFA;
+        color: #1f1d1c;
+        padding: 80px 70px;
+    }
+
+
+
+    .all-products {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        padding-top: 100px;
+    }
+
+

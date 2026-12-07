@@ -9,7 +9,7 @@ import CoffeesPage from "./pages/ProductsPage/CoffeesPage/CoffeesPage";
 import CookiesPage from "./pages/ProductsPage/CookiesPage/CookiesPage";
 import MachineryPage from "./pages/ProductsPage/MachineryPage/MachineryPage";
 import ProductsPage from "./pages/ProductsPage/ProductsPage";
-import ProductDetailsPage from "./pages/ProductsPage/ProductDetailPage/ProductDetailsPage";
+import ProductDetailsContainer from "./pages/ProductsPage/ProductDetailPage/ProductDetailsContainer";
 import CartPage from "./pages/CartPage/CartPage";
 import LoginPage from "./pages/AuthPage/LoginPage";
 import RegisterPage from "./pages/AuthPage/RegisterPage";
@@ -32,7 +32,7 @@ function App() {
                             <Route path="/" element={<HomePage />} />
                             <Route path="/our-story" element={<OurStoryPage />} />
                             <Route path="/products" element={<ProductsPage />} />
-                            <Route path="/products/:category/:slug" element={<ProductDetailsPage />} />
+                            <Route path="/products/:category/:slug" element={<ProductDetailsContainer />} />
                             <Route path="/categories" element={<CategoriesPage />} />
                             <Route path="/categories/coffees" element={<CoffeesPage />} />
                             <Route path="/categories/cookies" element={<CookiesPage />} />

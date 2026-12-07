@@ -1,0 +1,37 @@
+
+
+    .product-card {
+        flex: 0 0 calc(25% - 22.5px);
+    }
+
+
+    .product-title, .price {
+        color: #343434;
+    }
+
+
+    .view-details {
+        color: #660000;
+        margin-top: 5px;
+    }
+
+
+    .view-details:hover {
+        color:#E8650A
+    }
+
+    .product-footer button {
+        color: #1A1919;
+        font-weight: 500;
+        height: 50px;
+        width: 200px;
+        transition: background-color 0.2s ease, color 0.2s ease;
+
+    }
+
+
+    .product-footer button:hover {
+        background-color: #e5592b;
+        border: none;
+        color: #F5F5F5;
+    }

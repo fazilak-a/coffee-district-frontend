@@ -1,0 +1,43 @@
+
+
+
+    .coffee-section {
+        padding: 80px;
+        background-color: #fafafa;
+        color: #1f1d1c;
+    }
+
+
+
+    .coffee-banner {
+        width: 100%;
+        height: clamp(240px, 27vw, 500px);
+        margin: 2rem 0 3rem;
+        overflow: hidden;
+    }
+
+
+    .coffee-banner img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        object-position: center;
+    }
+
+
+    .all-coffees {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        padding-top: 30px;
+    }
+
+
+    h1 {
+        font-size: 50px;
+        text-align: center;
+
+    }
+
+
+

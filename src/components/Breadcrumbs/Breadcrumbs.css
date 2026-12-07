@@ -1,0 +1,30 @@
+
+    .breadcrumb {
+        display: flex;
+        gap: 0.5rem;
+
+
+    }
+
+    .breadcrumb span {
+        font-size: 18px;
+    }
+
+    .breadcrumb a {
+        color: #8a8a8a;
+        text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+        color: #ff6b35;
+    }
+
+    .breadcrumb span.current {
+        color: #252525;
+    }
+
+    .breadcrumb span.separator {
+        color: #8a8a8a;
+        margin-left: 15px;
+        margin-right: 10px;
+    }
