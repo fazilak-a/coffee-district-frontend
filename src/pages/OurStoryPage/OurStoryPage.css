@@ -1,0 +1,142 @@
+
+
+    .our-story-page {
+        min-height: calc(100vh - var(--navbar-height));
+        background: #1f1d1c;
+    }
+
+
+
+    .story-page {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+
+
+    .story-page-image {
+        flex: 1.2 1 30rem;
+        min-width: 0;
+        height: 68.75rem;
+        object-fit: cover;
+        object-position: center;
+        opacity: 0;
+        transform: translateX(-2.5rem);
+
+        animation: story-image-enter 1s ease forwards;
+    }
+
+
+
+    .story-page-text {
+        flex: 1 1 24rem;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        padding: 3.125rem;
+
+        opacity: 0;
+        transform: translateX(2.5rem);
+
+        animation: story-text-enter 1s ease 0.3s forwards;
+    }
+
+
+
+    .story-page-text h1 {
+        font-size: clamp(1.5rem, 1.1rem + 1vw, 2rem);
+        color: #e8650a;
+        font-weight: 400;
+        letter-spacing: 5px;
+        margin-top: 1.25rem;
+        margin-bottom: 2.62rem;
+        text-align: left;
+    }
+
+
+    .story-page-text p {
+        font-size: clamp(1rem, 0.92rem + 0.25vw, 1.18rem);
+        color: #dccfc0;
+        text-align: left;
+        line-height: 1.9;
+        letter-spacing: 0.25rem;
+        margin-bottom: 1.5rem;
+    }
+
+
+
+    @keyframes story-image-enter {
+        from {
+            opacity: 0;
+            transform: translateX(-2.5rem);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+
+    @keyframes story-text-enter {
+        from {
+            opacity: 0;
+            transform: translateX(2.5rem);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+
+
+
+    @media screen and (max-width: 920px) {
+        .story-page {
+            flex-direction: column;
+        }
+
+        .story-page-image {
+            width: 100%;
+            flex: none;
+            height: 32rem;
+        }
+
+        .story-page-text {
+            width: 100%;
+            flex: none;
+            padding: 2.5rem 2rem;
+        }
+    }
+
+
+
+
+    @media screen and (max-width: 600px) {
+
+        .story-page-text p br {
+            display: none;
+        }
+
+        .story-page-image {
+            height: 22rem;
+        }
+
+        .story-page-text {
+            padding: 2rem 1.25rem;
+        }
+
+        .story-page-text h1 {
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            letter-spacing: 3px;
+        }
+
+        .story-page-text p {
+            letter-spacing: 0.05rem;
+        }
+
+    }
